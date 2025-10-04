@@ -18,12 +18,29 @@ function getHumanChoice() {
 
 function playRound(humanChoice, computerChoice) {
     humanChoice = humanChoice.toLowerCase();
-    if (humanChoice === "rock")
+    if (humanChoice === "rock") {
         if (computerChoice === "paper") {
             console.log("Human: Rock\nComputer: Paper\n\nComputer Wins")
         } else if (computerChoice === "scissors") {
             console.log("Human: Rock\nComputer: Scissors\n\nPlayer Wins");
         } else if (humanChoice === computerChoice) {
-            console.log("Human: Rock\nComputer: Rock\n\nCTie game")
+            console.log("Human: Rock\nComputer: Rock\n\nTie game")
         }
+    } else if (humanChoice === "paper") {
+        if (computerChoice === "rock") {
+            console.log("Human: Paper\nComputer: Rock\n\nPlayer Wins")
+        } else if (computerChoice === "scissors") {
+            console.log("Human: Paper\nComputer: Scissors\n\nComputer Wins");
+        } else if (humanChoice === computerChoice) {
+            console.log("Human: Paper\nComputer: Paper\n\nTie game")
+        }
+    } else if (humanChoice === "scissors") {
+        if (computerChoice === "rock") {
+            console.log("Human: Scissors\nComputer: Rock\n\nComputer Wins")
+        } else if (computerChoice === "paper") {
+            console.log("Human: Scissors\nComputer: Paper\n\nPlayer Wins");
+        } else if (humanChoice === computerChoice) {
+            console.log("Human: Paper\nComputer: Paper\n\nTie game")
+        }
+    }
 }
